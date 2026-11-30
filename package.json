@@ -1,0 +1,34 @@
+{
+  "name": "depeg-shield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DepegShield is a Uniswap v4 hook for pegged pools: swaps that push the price away from the peg pay a higher LP fee, swaps that push it back pay a lower one, scaled by tick deviation. No oracle, no admin, unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/depeg-shield.git"
+  },
+  "homepage": "https://depeg-shield.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-hooks",
+    "solidity",
+    "foundry",
+    "defi",
+    "amm",
+    "dynamic-fee",
+    "stablecoin",
+    "peg",
+    "depeg",
+    "oracle-free"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/depeg-shield/issues"
+  }
+}
